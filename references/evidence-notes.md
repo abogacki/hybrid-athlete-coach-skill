@@ -1,30 +1,29 @@
-# Evidence Notes & Changes vs the Single-Sport Skills
+# Evidence Notes
 
-Why this skill differs from the original `cycling`, `running` and `weight-training` skills, with key sources. Use it to explain a rule to an athlete, or when sources conflict.
+The evidence behind the skill's key rules. Use it to explain a rule to an athlete.
 
 ---
 
-## 1. Rules that were updated
+## 1. Key rules and their evidence
 
-| Original rule | Updated rule | Reason |
-| --- | --- | --- |
-| Running: weekly distance ≤ +10% ("10% rule") as the main guardrail | Single-run distance ≤ 110% of the 30-day longest run is the main guardrail; weekly growth stays moderate | Frandsen et al. 2025 (BJSM, 5,205 runners): single-session spikes predicted overuse injury; week-to-week change and ACWR did not |
-| Running: require 170–180 spm for everyone | Judge cadence against the runner's own baseline and speed; +5–10% for overstriders or injury history | Cadence is individual and speed-dependent; modest increases lower joint loading (Heiderscheit et al. 2011) |
-| Strength: interference is mTOR vs AMPK competition, so always separate | Hypertrophy and max strength are largely unaffected; explosive strength is blunted, mainly in same-session work | Schumann et al. 2022 (Sports Med); Lundberg et al. 2022 (small fibre-level effect); Huiberts et al. 2024 (sex differences) |
-| Cycling: "+3–5 TSS/week" ramp | CTL ramp ≈ 3–6/week | The original mixed TSS and CTL units |
-| Each sport ran its own deload | Synchronized deloads across all sports | One recovery budget |
-| Load = TSS | Two ledgers: systemic (TSS) + tissue (run km/longest run, strength sets, sRPE) | TSS undercounts lifting and running tissue stress |
-| Single-day HRV drop > 1.5 SD means rest | 7-day rolling HRV vs normal range, triangulated with other signals | Day-to-day HRV is noisy; trends are more valid (Plews et al.) |
+| Rule | Evidence |
+| --- | --- |
+| Keep any single run ≤ 110% of the longest run in the past 30 days; grow weekly volume moderately | Single-session spikes predicted overuse injury in 5,205 runners; week-to-week change and the acute:chronic workload ratio did not (Frandsen et al. 2025, BJSM) |
+| Judge cadence against the runner's own baseline and speed; +5–10% for overstriders or injury history | Cadence is individual and rises with speed; a modest increase lowers knee and hip loading (Heiderscheit et al. 2011) |
+| Lifting and endurance can be combined without losing muscle or max strength; keep explosive work away from same-session endurance | Concurrent training doesn't impair hypertrophy or maximal strength, but blunts explosive strength, mainly within one session (Schumann et al. 2022); possible small fibre-level hypertrophy cost (Lundberg et al. 2022); lower-body interference mainly in males (Huiberts et al. 2024) |
+| Heavy strength work for endurance athletes | Improves running economy and time-trial performance (Llanos-Lagos et al. 2024) and cycling efficiency and anaerobic power (Eur J Appl Physiol 2025); moderate net benefit across endurance sports (Berryman et al. 2018) |
+| Cycling CTL ramp ≈ 3–6 points/week, TSB above −30 | Banister impulse-response model; sustainable ramp and TSB ranges from PMC practice |
+| Two load ledgers: systemic (TSS) and tissue (run km and longest run, strength sets, sRPE) | TSS undercounts lifting and running tissue stress; injury follows tissue load, not total TSS |
+| Synchronized deloads across all sports | All three sports draw on one recovery budget |
+| Read HRV as a 7-day rolling average against a normal range, alongside other signals | Single-day HRV is noisy; rolling trends are more valid for training decisions (Plews et al.) |
+| Mostly low-intensity endurance (polarized or pyramidal distribution) | The distribution most successful endurance athletes use |
+| RIR autoregulation, 10–20 hard sets per muscle per week, no failure on heavy free-weight compounds | Volume dose-response with diminishing returns (Pelland et al. 2024); strength gains similar across a wide RIR range (Robinson et al. 2024) |
+| Tapers of ~8–14 days: volume −40–60%, intensity kept | Taper meta-analysis (Bosquet et al. 2007) |
+| Race fueling 60–90 g/h carbohydrate, up to 120 g/h with glucose:fructose and gut training | ACSM position statement (Thomas, Erdman & Burke 2016) and multiple-transportable-carbohydrate research |
+| No cold-water immersion within ~4 h after lifting when strength or hypertrophy is the goal | Cold water blunts anabolic signalling and long-term gains (Roberts et al. 2015) |
+| Adjust to the individual athlete's menstrual-cycle symptoms instead of prescribing by phase | Average phase effect on performance is trivial and highly variable (McNulty et al. 2020) |
 
-## 2. Rules kept (well supported)
-
-- Mostly low-intensity endurance distribution (polarized or pyramidal).
-- Interval targets and PMC ranges (TSB < −30 is high risk; +5–25 for racing).
-- RIR autoregulation, 10–20 hard sets per muscle per week for hypertrophy, and no failure on heavy free-weight compounds.
-- Endurance tapers of ~8–14 days: volume −40–60%, intensity maintained, frequency mostly kept (Bosquet et al. 2007 meta-analysis).
-- Race fueling at 60–90 g/h carbohydrate, up to 120 g/h with multiple transportable carbohydrates and gut training.
-
-## 3. Key sources
+## 2. Key sources
 
 - Frandsen JSB et al. *How much running is too much? Identifying high-risk running sessions in a 5200-person cohort study.* Br J Sports Med 2025.
 - Schumann M et al. *Compatibility of concurrent aerobic and strength training for skeletal muscle size and function.* Sports Med 2022;52:601–612.
@@ -39,7 +38,3 @@ Why this skill differs from the original `cycling`, `running` and `weight-traini
 - Bosquet L et al. *Effects of tapering on performance: a meta-analysis.* MSSE 2007.
 - Roberts LA et al. *Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training.* J Physiol 2015.
 - McNulty KL et al. *The effects of menstrual cycle phase on exercise performance in eumenorrheic women.* Sports Med 2020.
-
-## 4. Attribution
-
-Synthesized from the MIT-licensed `cycling`, `running` and `weight-training` skills by jelmervdm (<https://github.com/jelmervdm/skills>), with the updates above.

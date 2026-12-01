@@ -1,6 +1,6 @@
 # Fueling Reference
 
-Carbohydrate periodization by training day, protein, intra-session fueling, race fueling and hydration. For deeper nutrition (RED-S, supplements, body composition), defer to the `sports-nutrition` skill if available.
+Carbohydrate periodization by training day, protein, intra-session fueling, race fueling and hydration. For RED-S, supplements or body-composition goals, refer the athlete to a sports dietitian.
 
 ---
 

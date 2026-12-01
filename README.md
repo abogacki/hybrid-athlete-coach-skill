@@ -27,10 +27,6 @@ Or copy this folder into your agent's skills directory, for example `~/.claude/s
 - `SKILL.md`: the core coaching rules, which work on their own
 - `references/`: deeper detail per topic (cycling, running, strength, combining the sports, readiness, fueling, platform integrations, evidence notes)
 
-## Credits
-
-Built from the MIT-licensed cycling, running and weight-training skills by [jelmervdm](https://github.com/jelmervdm/skills), combined into one coach and updated against current research. `references/evidence-notes.md` lists what changed and why.
-
 ## Disclaimer
 
 This is general training guidance, not medical advice. See a clinician for pain, illness or injury.

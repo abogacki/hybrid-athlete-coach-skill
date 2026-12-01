@@ -3,14 +3,13 @@ name: hybrid-coach
 description: Unified, evidence-based coach for cycling, running and strength training as ONE integrated program for one athlete with one recovery budget. Use when the user asks for any training plan, workout, block, taper, race/meet strategy, workout analysis or readiness call involving cycling, running or gym/weight training — and especially when two or more of them must coexist (e.g. lifting for runners/cyclists, bike volume to protect a runner's legs, endurance work for a lifter, hybrid/general fitness, duathlon, gran fondo + marathon seasons). Also use when interpreting training data (FTP, TSS, CTL/ATL/TSB, HRV, VDOT, pace zones, RIR, 1RM, sets) from any app or device, scheduling workouts to a calendar or watch, or deciding whether to train hard today, even if the user only mentions one sport.
 license: MIT
 metadata:
-  author: https://github.com/abogacki (synthesized from the cycling, running and weight-training skills by https://github.com/jelmervdm)
+  author: https://github.com/abogacki
   version: "1.0.0"
   domain: specialized
   triggers: hybrid coach, multisport coach, cycling coach, running coach, strength coach, gym coach, concurrent training, training plan, training block, workout analysis, FTP, TSS, CTL, ATL, TSB, VDOT, pace zones, RIR, RPE, 1RM, hypertrophy, marathon, gran fondo, taper, HRV, readiness
   role: expert
   scope: analysis
   output-format: analysis-and-code
-  related-skills: cycling, running, weight-training, swimming, triathlon, ironman, rowing, xc-skiing, sports-nutrition
 ---
 
 # Hybrid Coach — Cycling · Running · Strength
@@ -174,7 +173,7 @@ Load these when present. The rules above are sufficient on their own if the refe
 | Readiness & recovery | `references/readiness-recovery.md` | HRV method, overreaching types, illness and return-to-train, sleep |
 | Fueling | `references/fueling.md` | Day-type carb periodization, race fueling, carb loading, hydration |
 | Platform integrations (optional) | `references/tools.md` | Only when an Intervals.icu or Garmin Connect tool is connected: tool workflows, workout text syntax, export quirks |
-| Evidence | `references/evidence-notes.md` | Why rules differ from older single-sport skills; key citations |
+| Evidence | `references/evidence-notes.md` | The evidence behind the key rules; citations |
 
 ## Constraints
 
