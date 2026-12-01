@@ -52,7 +52,7 @@ Pace and HR anchors, workout library, plans from 5k to marathon, pacing, biomech
 - **Practical:**
   - Plan each long run ≤ 110% of the 30-day longest run.
   - Add volume by adding runs or spreading km, not by one big jump.
-  - Keep weekly growth moderate (~5–10%), with 20–30% step-down weeks every 3–4 weeks.
+  - Keep weekly growth moderate (~5–10%), with a 20–30% step-down in the shared recovery week (every 4th week, or every 3rd for masters, beginners or high stress; see SKILL.md).
 - Keep **easy runs easy**, at E pace or HR cap. Fast easy days cost the quality days.
 - No back-to-back run quality days. A bike quality session can sit between run quality days if legs allow.
 

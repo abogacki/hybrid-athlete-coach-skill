@@ -57,7 +57,7 @@ Add RIR to the reps to find the load. For example, 5 reps @ 2 RIR ≈ a 7RM ≈ 
 | Max strength (intensification) | 3–6 | 3–6 | ~80–90%, 1–2 RIR | longer rests of 3–5 min |
 | Power / realization | 2–3 | 1–5 | fast intent, 30–60% for power lifts, or heavy singles | low volume |
 | Peak (meet) | 1–2 | 1–3 | ≥ 90% | volume −50% |
-| Deload | 1 | — | load −10%, 3–4 RIR | sets −40–50% |
+| Deload | 1 | — | load −10%, 3–4 RIR | sets −40–50%; take it in the shared recovery week |
 
 **Progression:** use double progression (fill the rep range at the target RIR, then add 2.5–5% load), or add 1–2 sets per week through an accumulation block.
 

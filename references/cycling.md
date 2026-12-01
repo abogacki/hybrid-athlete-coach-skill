@@ -92,7 +92,7 @@ HR lags 15–60 s behind power and drifts with heat, dehydration and fatigue.
 
 ## 5. Workout library
 
-Percentages are % FTP, written as a compact step notation (`Nx` = repeat the steps below). Platforms that import text workouts may need their own syntax; `tools.md` covers one example.
+Percentages are % FTP, written as a compact step notation (`Nx` = repeat the steps below). Convert to the athlete's platform syntax when exporting.
 
 ```text
 Z2 Endurance 90'
@@ -161,7 +161,7 @@ Low-cadence strength-endurance
 | Peak / specialty | 2–4 | race demands, W' | race simulations, Z6–Z7 |
 | Taper | 1–2 | shed fatigue | volume −40–60%, short race-pace touches |
 
-- Use 3:1 loading:deload weeks as the standard, or 2:1 for masters and high stress.
+- Use 3:1 loading:deload weeks as the standard, or 2:1 for masters and high stress. In a hybrid plan this is the shared recovery week for all sports.
 - A deload week cuts volume 30–50% and keeps one short intensity touch (e.g. 3×3′ threshold).
 
 ## 8. Pacing

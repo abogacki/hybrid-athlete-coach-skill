@@ -12,20 +12,22 @@ It's an [agent skill](https://docs.claude.com/en/docs/agents-and-tools/agent-ski
 - Analyzes rides, runs and lifting sessions, including what each one costs the next two days
 - Plans race tapers, pacing and fueling, and powerlifting meet attempts
 
-It works from whatever data you have, typed in or pasted. If an Intervals.icu or Garmin Connect connection is available, optional guidance in `references/tools.md` covers it.
+It works from whatever data you have, typed in or pasted. If the agent has access to a training platform, wearable or calendar, it uses that data too.
 
 ## Install
 
+The skill's folder must be named `hybrid-coach`, matching the skill's name, so clone the repo into a folder with that name. For Claude Code:
+
 ```bash
-npx skills add abogacki/hybrid-athlete-coach-skill
+git clone https://github.com/abogacki/hybrid-athlete-coach-skill ~/.claude/skills/hybrid-coach
 ```
 
-Or copy this folder into your agent's skills directory, for example `~/.claude/skills/hybrid-coach/`.
+For other agents, clone it into that agent's skills folder under the same name. To update later, run `git pull` inside that folder.
 
 ## Structure
 
 - `SKILL.md`: the core coaching rules, which work on their own
-- `references/`: deeper detail per topic (cycling, running, strength, combining the sports, readiness, fueling, platform integrations, evidence notes)
+- `references/`: deeper detail per topic (cycling, running, strength, combining the sports, readiness, fueling, worked examples, evidence notes)
 
 ## Disclaimer
 
